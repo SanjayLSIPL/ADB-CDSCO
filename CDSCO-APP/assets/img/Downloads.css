@@ -1,0 +1,224 @@
+@charset "utf-8";
+/* CSS Document */
+body{
+background-color:#EEEEEE;
+}
+
+.profile{
+font-family:"Trebuchet MS";
+font-size:16px;
+color:#E2502C;
+font-weight:bold;
+}
+
+
+.smname{
+font-family:Arial, Helvetica, sans-serif;
+font-size:14px;
+color:#E2502C;
+font-weight:bold;
+line-height:25px;
+}
+
+.normalname{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	color:#3C3C3C;
+	font-weight:bold;
+	height: 35px;
+}
+
+
+
+.tophd{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bold;
+	color:white;
+	text-align:center;
+	line-height:35px;
+	border-right:1px solid #828282;
+}
+.botxt{
+font-size:12px;
+color:#6C6C6C;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+line-height:25px;
+/*border-right:1px solid #055387;*/
+
+padding-left:3px;
+}
+.footleft{
+	float:left;
+	width:400px;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:11px;
+	color:#ffffff;
+	text-decoration:none;
+	padding-left:7px;
+	line-height:30px;
+	
+}
+.powered{
+float:right;
+width:#ffffff;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+font-size:11px;
+color:#23548E;
+line-height:30px;
+
+text-decoration:none;
+
+}
+.powered a{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	color:#FFFFFF;
+	font-weight:bold;
+	text-decoration:none;
+}
+.powered a:hover{
+text-decoration:underline;
+}
+.nav ul{
+list-style:none;
+margin:0px;
+padding:0px;
+}
+.nav li{
+margin:1px;
+float: right;
+background-color:#275281;
+
+}
+.nav li a{
+font-family:Arial, Helvetica, sans-serif;
+font-size:.75em;
+color:#dcfbff;
+text-align:center;
+display:block;
+width:150px;
+height:34px;
+text-decoration:none;
+line-height:34px;
+}
+.nav li a:hover{
+text-decoration:underline;
+}
+
+
+
+
+
+			.calendar {
+				font-family: 'Trebuchet MS', Tahoma, Verdana, Arial, sans-serif;
+				font-size: 0.9em;
+				background-color: #EEE;
+				color: #333;
+				border: 1px solid #DDD;
+				-moz-border-radius: 4px;
+				-webkit-border-radius: 4px;
+				border-radius: 4px;
+				padding: 0.2em;
+				width: 14em;
+			}
+			
+			.calendar .months {
+				background-color: #F6AF3A;
+				border: 1px solid #E78F08;
+				-moz-border-radius: 4px;
+				-webkit-border-radius: 4px;
+				border-radius: 4px;
+				color: #FFF;
+				padding: 0.2em;
+				text-align: center;
+			}
+			
+			.calendar .prev-month,
+			.calendar .next-month {
+				padding: 0;
+			}
+			
+			.calendar .prev-month {
+				float: left;
+			}
+			
+			.calendar .next-month {
+				float: right;
+			}
+			
+			.calendar .current-month {
+				margin: 0 auto;
+			}
+			
+			.calendar .months .prev-month,
+			.calendar .months .next-month {
+				color: #FFF;
+				text-decoration: none;
+				padding: 0 0.4em;
+				-moz-border-radius: 4px;
+				-webkit-border-radius: 4px;
+				border-radius: 4px;
+				cursor: pointer;
+			}
+			
+			.calendar .months .prev-month:hover,
+			.calendar .months .next-month:hover {
+				background-color: #FDF5CE;
+				color: #C77405;
+			}
+			
+			.calendar table {
+				border-collapse: collapse;
+				padding: 0;
+				font-size: 0.8em;
+				width: 100%;
+			}
+			
+			.calendar th {
+				text-align: center;
+			}
+			
+			.calendar td {
+				text-align: right;
+				padding: 1px;
+				width: 14.3%;
+			}
+			
+			.calendar td span {
+				display: block;
+				color: #1C94C4;
+				background-color: #F6F6F6;
+				border: 1px solid #CCC;
+				text-decoration: none;
+				padding: 0.2em;
+				cursor: pointer;
+			}
+			
+			.calendar td span:hover {
+				color: #C77405;
+				background-color: #FDF5CE;
+				border: 1px solid #FBCB09;
+			}
+			
+			.calendar td.today span {
+				background-color: #FFF0A5;
+				border: 1px solid #FED22F;
+				color: #363636;
+			}
+.style4 {color: #ffffff; font-weight: bold; }
+
+
+.warhd{
+font-family:Arial, Helvetica, sans-serif; 
+font-size:14px;
+color:#882809;
+line-height:25px;
+
+}
+.wartxt{
+font-family:Arial, Helvetica, sans-serif; 
+font-size:12px;
+color:#626262;
+line-height:25px;
+border-right:1px solid #DFDFDF;
+}

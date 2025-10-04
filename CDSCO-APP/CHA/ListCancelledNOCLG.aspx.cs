@@ -1,0 +1,362 @@
+﻿using System;
+using System.Collections;
+using System.Configuration;
+using System.Data;
+using System.Linq;
+using System.Web;
+using System.Web.Security;
+using System.Web.UI;
+using System.Web.UI.HtmlControls;
+using System.Web.UI.WebControls;
+using System.Web.UI.WebControls.WebParts;
+using System.Xml.Linq;
+using CHA;
+using FSSAI_ImportLogin;
+using System.IO;
+
+public partial class CHA_ListCancelledNOCLG : System.Web.UI.Page
+{
+
+    string LicenseNo;
+
+    string ConID = "", HSCode = "", IECODE = "", BOE = "";
+    static bool Sflag;
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (Session["USERID"] == null || Session["USERTYPE"] == null || Session["USERTYPE"].ToString() != "CHA")
+        {
+            Response.Redirect("~/error.htm");
+        }
+        if (Session["LicenseNo"] != null)
+        {
+            LicenseNo = Session["LicenseNo"].ToString();
+        }
+
+        if (!IsPostBack)
+        {
+            BindApplications_NOCLG_Issued();
+        }
+    }
+    void BindApplications_NOCLG_Issued()
+    {
+        /// <summary>
+        /// Purpose                     : This Function is used to bind the List of issued NOC Application(s).
+        /// Created by                  : FICS Development Team
+        /// Created on                  : Feb 2011
+        /// Modification History        : Comments Added by jitendra on 10/06/2016
+        /// </summary>
+        CHAClient client = new CHAClient();
+        FSSAI_ImportLoginClient LGN = new FSSAI_ImportLoginClient();
+        CommonFunctions CF = new CommonFunctions();
+        DataSet ds = new DataSet();
+        try
+        {
+            Sflag = true;
+            client.Open();
+            ds = client.BindApplications_NOCLG_Issued(LicenseNo);
+            client.Close();
+            Session["dtDetails"] = ds.Tables[5];
+            gvApplication.DataSource = ds.Tables[4];
+            gvApplication.DataBind();
+        }
+        catch (Exception Ex)
+        {
+            string PageName = System.IO.Path.GetFileName(Request.Path);
+            string Method_name = new System.Diagnostics.StackTrace().GetFrame(0).GetMethod().Name;
+            string ssn = Session["USERTYPE"].ToString();
+            LGN.Open();
+            int a = LGN.ErrorLog(PageName, Method_name, Ex.Message, ssn);
+            LGN.Close();
+
+        }
+
+        finally
+        {
+            CF.WCFProxyHandlingContracts(ref client);
+            CF.WCFProxyHandlingContracts(ref LGN);
+            ds.Dispose();
+            ds = null;
+        }
+
+
+    }
+    protected void gvApplication_PageIndexChanging(object sender, GridViewPageEventArgs e)
+    {
+        gvApplication.PageIndex = e.NewPageIndex;
+        if (Sflag == true)
+        {
+            BindApplications_NOCLG_Issued();
+        }
+        else
+        {
+            Search();
+        }
+       
+    }
+    protected void gvApplication_RowDataBound(object sender, GridViewRowEventArgs e)
+    {
+        try
+        {
+            if (e.Row.RowType == DataControlRowType.DataRow)
+            {
+                GridView gvProducts = (GridView)e.Row.FindControl("gvProducts");
+                HiddenField hdnAppID = (HiddenField)e.Row.FindControl("hdnAppID");
+
+                DataTable dtDetails = (DataTable)Session["dtDetails"];
+                DataTable dt = new DataTable();
+                DataRow[] foundrows = dtDetails.Select(" App_ID = '" + hdnAppID.Value + "' ");
+
+
+                DataColumn dcAppID = new DataColumn("App_ID");
+                dt.Columns.Add(dcAppID);
+
+                DataColumn dcImporter = new DataColumn("Importer");
+                dt.Columns.Add(dcImporter);
+
+                DataColumn dcBOE = new DataColumn("BOE");
+                dt.Columns.Add(dcBOE);
+
+                DataColumn dcInsOff = new DataColumn("InsOff");
+                dt.Columns.Add(dcInsOff);
+
+                DataColumn dcPrd = new DataColumn("Prd");
+                dt.Columns.Add(dcPrd);
+
+                DataColumn dcStatus = new DataColumn("st");
+                dt.Columns.Add(dcStatus);
+
+                DataColumn dcinsOff = new DataColumn("InspOff");
+                dt.Columns.Add(dcinsOff);
+
+                DataColumn dcHS = new DataColumn("HS");
+                dt.Columns.Add(dcHS);
+
+                DataColumn dcIT = new DataColumn("IT");
+                dt.Columns.Add(dcIT);
+
+                // added by mansi for VI report 
+                DataColumn VIrpt = new DataColumn("Doc");
+                dt.Columns.Add(VIrpt);
+
+
+                for (int i = 0; i < foundrows.Length; i++)
+                {
+                    dt.Rows.Add(foundrows[i]["App_ID"].ToString(), foundrows[i]["Importer"].ToString(), foundrows[i]["BOE"].ToString(), foundrows[i]["InsOff"].ToString(), foundrows[i]["Prd"].ToString(), foundrows[i]["st"].ToString(), foundrows[i]["InspOff"].ToString(), foundrows[i]["HS"].ToString(), foundrows[i]["IT"].ToString()
+                        , foundrows[i]["Doc"].ToString()); // Added by mansi for VI report 
+                }
+
+
+                gvProducts.DataSource = dt;
+                gvProducts.DataBind();
+            }
+            
+        }
+        catch(Exception ex)
+        {
+
+        }
+    }
+    protected void gvProducts_RowDataBound(object sender, GridViewRowEventArgs e)
+    {
+        if (e.Row.RowType == DataControlRowType.DataRow)
+        {
+            HiddenField hdnAppID = (HiddenField)e.Row.FindControl("hdnAppID");
+            HiddenField hdnHS = (HiddenField)e.Row.FindControl("hdnHS");
+            HiddenField hdnItem1 = (HiddenField)e.Row.FindControl("hdnItem1"); // Added by mansi on 05.10.2018
+
+            LinkButton lnkPNOC = (LinkButton)e.Row.FindControl("lnkPNOC"); // Added by mansi
+            
+
+            HiddenField hdnDoc = (HiddenField)e.Row.FindControl("hdnDoc");
+            HyperLink lnkDoc = (HyperLink)e.Row.FindControl("lnkDoc");
+            if (!string.IsNullOrEmpty(hdnDoc.Value))
+            {
+                lnkDoc.NavigateUrl = ConfigurationManager.AppSettings["FSSAI_Doc_View_Path"].ToString() + hdnDoc.Value;
+            }
+            else
+            {
+                lnkDoc.Text = "N/A";
+            }
+            // ***************/
+
+
+        }
+
+    }
+
+    protected void lnkNOC_Click(object sender, EventArgs e)
+    {
+        LinkButton lnkNOC = (LinkButton)sender;
+        HiddenField hdnBOE = (HiddenField)lnkNOC.FindControl("hdnBOE");
+        HiddenField hdnHS = (HiddenField)lnkNOC.FindControl("hdnHS");
+        HiddenField hdnAppID = (HiddenField)lnkNOC.FindControl("hdnAppID");
+        //HiddenField hdnItem = (HiddenField)lnkNOC.FindControl("hdnItem");
+        HiddenField hdnItem1 = (HiddenField)lnkNOC.FindControl("hdnItem1");
+
+        Session["BOE"] = hdnBOE.Value;
+        Session["HS"] = hdnHS.Value;
+        Session["CID_A"] = hdnAppID.Value;
+        Session["Item"] = hdnItem1.Value;
+        Response.Redirect("../CHA/NOC.aspx");
+
+    }
+    protected void lnkPNOC_Click(object sender, EventArgs e)
+    {
+        LinkButton lnkNOC = (LinkButton)sender;
+        HiddenField hdnBOE = (HiddenField)lnkNOC.FindControl("hdnBOE");
+        HiddenField hdnHS = (HiddenField)lnkNOC.FindControl("hdnHS");
+        HiddenField hdnAppID = (HiddenField)lnkNOC.FindControl("hdnAppID");
+        //HiddenField hdnItem = (HiddenField)lnkNOC.FindControl("hdnItem");
+        HiddenField hdnItem1 = (HiddenField)lnkNOC.FindControl("hdnItem1");
+
+        //Session["BOE"] = hdnBOE.Value;
+        //Session["HS"] = hdnHS.Value;
+        //Session["CID_A"] = hdnAppID.Value;
+        //Session["Item"] = hdnItem1.Value;
+
+        this.Context.Items["App_ID"] = hdnAppID.Value;
+        this.Context.Items["HS"] = hdnHS.Value;
+        this.Context.Items["BOE"] = hdnBOE.Value;
+        this.Context.Items["Item"] = hdnItem1.Value;
+
+        // Response.Redirect("../CHA/NOC.aspx");
+        //Response.Redirect("../CHA/PNOC_Certificate.aspx");
+        Server.Transfer("PNOC_Certificate.aspx", true);
+
+    }
+
+
+    protected void btnSearch_Click(object sender, EventArgs e)
+    {
+        Search();
+    }
+    void Search()
+    {
+        /// <summary>
+        /// Purpose                     : This Function is used to bind the List of issued NOC Application(s)(after search).
+        /// Created by                  : FICS Development Team
+        /// Created on                  : Feb 2011
+        /// Modification History        : Comments Added by jitendra on 10/06/2016
+        /// </summary>
+        CHAClient client = new CHAClient();
+        FSSAI_ImportLoginClient LGN = new FSSAI_ImportLoginClient();
+        CommonFunctions CF = new CommonFunctions();
+        DataSet ds = new DataSet();
+        CompositeDataTypes MyProp = new CompositeDataTypes();
+
+        if (txtConsignmentID.Text == "" || txtConsignmentID.Text == "ICA20110600XXXXXX")
+        {
+            ConID = "";
+        }
+        else
+        {
+            ConID = txtConsignmentID.Text;
+        }
+        if (txtHsCode.Text == "" || txtHsCode.Text == "08081XXX")
+        {
+            HSCode = "";
+        }
+        else
+        {
+            HSCode = txtHsCode.Text;
+        }
+        if (txtIECODE.Text == "" || txtIECODE.Text == "0391139XXX")
+        {
+            IECODE = "";
+        }
+        else
+        {
+            IECODE = txtIECODE.Text;
+        }
+        if (txtBillofEntry.Text == "" || txtBillofEntry.Text == "669XXXX")
+        {
+            BOE = "";
+        }
+        else
+        {
+            BOE = txtBillofEntry.Text;
+        }
+
+        MyProp.IECODE = IECODE;
+        MyProp.HSCode = HSCode;
+        MyProp.BillofEntry = BOE;
+        MyProp.ConsignmentID = ConID;
+        MyProp.CHA_LicenceNo = Session["LicenseNo"].ToString();
+
+        try
+        {
+            Sflag = false;
+            client.Open();
+            ds = client.BindApplications_NOC_IssuedSearch(MyProp);
+            client.Close();
+
+            Session["dtDetails"] = ds.Tables[5];
+            gvApplication.DataSource = ds.Tables[4];
+            gvApplication.DataBind();
+        }
+        catch (Exception Ex)
+        {
+            string PageName = System.IO.Path.GetFileName(Request.Path);
+            string Method_name = new System.Diagnostics.StackTrace().GetFrame(0).GetMethod().Name;
+            string ssn = Session["USERTYPE"].ToString();
+            LGN.Open();
+            int a = LGN.ErrorLog(PageName, Method_name, Ex.Message, ssn);
+            LGN.Close();
+
+        }
+
+        finally
+        {
+            CF.WCFProxyHandlingContracts(ref client);
+            CF.WCFProxyHandlingContracts(ref LGN);
+            ds.Dispose();
+            ds = null;
+        }
+
+    }
+    
+    protected void btnViewAll_Click(object sender, EventArgs e)
+    {
+        BindApplications_NOCLG_Issued();
+        Reset();
+    }
+    void Reset()
+    {
+        txtHsCode.Text = "";
+        txtConsignmentID.Text = "";
+        txtIECODE.Text = "";
+        txtBillofEntry.Text = "";
+    }
+   
+    protected void gvSample_RowDataBound(object sender, GridViewRowEventArgs e)
+    {
+
+        if (e.Row.RowType == DataControlRowType.DataRow)
+        {
+
+            HiddenField hdnReportfile = (HiddenField)e.Row.FindControl("hdnReportfile");
+            HyperLink hypDoc = (HyperLink)e.Row.FindControl("lnk_Report");
+
+            if (hdnReportfile.Value != "")
+            {
+                string myDocURL = ConfigurationManager.AppSettings["FSSAIDoc_Save_Path"].ToString() + hdnReportfile.Value;
+                string myDocURLview = ConfigurationManager.AppSettings["FSSAI_Doc_View_Path"].ToString() + hdnReportfile.Value;
+                //string myDocURL = "../writereaddata/" + hdnDocFile.Value;
+
+                if (File.Exists(myDocURL))
+                {
+                    hypDoc.NavigateUrl = myDocURLview;
+                }
+                else
+                {
+                    hypDoc.Attributes.Add("onClick", "alert('Please contact to System administrator to view this document.');");
+
+                }
+
+            }
+
+        }
+    }
+    
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="7739a0b7-7d2e-4b5b-9f1a-6a17a48f55eb" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:57804/CHA.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="CHA3.xsd" MetadataType="Schema" ID="8d03ad1b-e4e7-4ba6-84b5-5eb881c3d529" SourceId="1" SourceUrl="http://localhost:57804/CHA.svc?xsd=xsd2" />
+    <MetadataFile FileName="CHA1.xsd" MetadataType="Schema" ID="4e19d100-4c49-4db6-938a-e46c0d436b2e" SourceId="1" SourceUrl="http://localhost:57804/CHA.svc?xsd=xsd3" />
+    <MetadataFile FileName="CHA.xsd" MetadataType="Schema" ID="3550e377-08f6-46be-8317-a5fa473d6656" SourceId="1" SourceUrl="http://localhost:57804/CHA.svc?xsd=xsd0" />
+    <MetadataFile FileName="CHA.wsdl" MetadataType="Wsdl" ID="9d9588b6-22fd-475c-bcb5-35f98e90967f" SourceId="1" SourceUrl="http://localhost:57804/CHA.svc?wsdl" />
+    <MetadataFile FileName="CHA.disco" MetadataType="Disco" ID="5744e9d1-8187-42ed-a5e4-614d514fc6e0" SourceId="1" SourceUrl="http://localhost:57804/CHA.svc?disco" />
+    <MetadataFile FileName="CHA2.xsd" MetadataType="Schema" ID="9da3eb97-77ee-4567-bb27-79c733687287" SourceId="1" SourceUrl="http://localhost:57804/CHA.svc?xsd=xsd1" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

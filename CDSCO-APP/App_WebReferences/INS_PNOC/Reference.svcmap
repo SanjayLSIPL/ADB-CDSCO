@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="e54cad53-27e8-4885-a008-13d71e1960e9" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:58825/INS_PNOC.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="INS_PNOC.xsd" MetadataType="Schema" ID="d4e443a7-03f8-4fd5-9bb4-199da5c6d397" SourceId="1" SourceUrl="http://localhost:58825/INS_PNOC.svc?xsd=xsd2" />
+    <MetadataFile FileName="INS_PNOC1.xsd" MetadataType="Schema" ID="2787fb19-22b6-48a9-b701-fae320ac3552" SourceId="1" SourceUrl="http://localhost:58825/INS_PNOC.svc?xsd=xsd1" />
+    <MetadataFile FileName="INS_PNOC2.xsd" MetadataType="Schema" ID="04ba6ef3-1f5e-478d-9916-704d3e24310d" SourceId="1" SourceUrl="http://localhost:58825/INS_PNOC.svc?xsd=xsd0" />
+    <MetadataFile FileName="INS_PNOC.disco" MetadataType="Disco" ID="49ddfb08-5921-4671-867e-1e0cf7fd2cb3" SourceId="1" SourceUrl="http://localhost:58825/INS_PNOC.svc?disco" />
+    <MetadataFile FileName="INS_PNOC3.xsd" MetadataType="Schema" ID="6288965d-5f5e-415a-9b49-972c281ad3df" SourceId="1" SourceUrl="http://localhost:58825/INS_PNOC.svc?xsd=xsd3" />
+    <MetadataFile FileName="INS_PNOC.wsdl" MetadataType="Wsdl" ID="e2375445-2906-451a-93b0-caa1210c1d48" SourceId="1" SourceUrl="http://localhost:58825/INS_PNOC.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

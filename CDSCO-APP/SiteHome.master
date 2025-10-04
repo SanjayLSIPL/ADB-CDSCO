@@ -1,0 +1,950 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="SiteHome.master.cs" Inherits="SiteHome" %>
+
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="cc1" %>
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <title>Welcome to Central Drugs Standard Control Organization</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+    <!-- Favicons -->
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet" integrity="sha384oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC" crossorigin="anonymous">
+     <script src="https://code.jquery.com/jquery-3.7.1.slim.min.js"></script>
+    <script src="CSS/HomeCSS/js/jquery-3.7.1.min.js"></script>
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
+    <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+    <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-datepicker/css/bootstrap-datepicker.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+     
+
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="CSS/ExistingCSS.css" rel="stylesheet" />
+    <script type="text/javascript" src="JS/hmac-sha256.js"></script>
+    <script type="text/javascript" src="JS/enc-base64-min.js"></script>
+    <script type="text/javascript" src="JS/encmd5.js"></script>
+    <script type="text/javascript" src="JS/JScript.js"></script>
+
+
+    <style>
+      /*  body {
+            background: linear-gradient(#ffffff9e, #ffffff7a), url(http://wccb.gov.in/App_Themes/DefaultTheme/images/bg-body.jpg);
+        }
+
+        #login .col-md-6 {
+            max-width: 48%;
+            border: 1px solid #e4e4e4;
+            margin-right: 12px;
+            padding: 15px !important;
+            background-color: white;
+            border-radius: 5px;
+        }
+
+        .labelcs {
+            color: white;
+            font-size: 16px;
+            margin-bottom: 0px;
+            line-height: 35px;
+            font-weight: bold;
+        }
+
+        .services .icon-box {
+            text-align: center;
+            border: 1px solid #d5e1ed;
+            padding: 80px 20px;
+            transition: all ease-in-out 0.3s;
+            width: 100% !important;
+            height: 415px !important;
+        }*/
+    </style>
+    <script language="JavaScript" type="text/javascript">
+        function isNumberKey(evt) {
+            var charCode = (evt.which) ? evt.which : event.keyCode
+            if (charCode > 31 && (charCode < 48 || charCode > 57))
+                return false;
+
+            return true;
+        }
+        function isCharKey(evt) {
+            var keyEntry = (evt.which) ? evt.which : event.keyCode
+            if (((keyEntry >= 65) && (keyEntry <= 90)) || ((keyEntry >= 97) && (keyEntry <= 122)) || (keyEntry == 32))
+                return true;
+            else
+                return false;
+        }
+    </script>
+    <script type="text/javascript">
+        $('#exampleModal').on('show.bs.modal', function (event) {
+            var button = $(event.relatedTarget) // Button that triggered the modal
+            var recipient = button.data('whatever') // Extract info from data-* attributes
+            // If necessary, you could initiate an AJAX request here (and then do the updating in a callback).
+            // Update the modal's content. We'll use jQuery here, but you could use a data binding library or other methods instead.
+            var modal = $(this)
+            modal.find('.modal-title').text('CDSCO Import Clearance' + CDSCO)
+            modal.find('.modal-body input').val(CDSCO)
+        })
+    </script>
+</head>
+<body>
+       <form id="form1" runat="server">
+       <%-- <div>
+            <input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+            <input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+            <input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="mLHRA3Cx6O4wvO5fpWeADXfrYpFpuHBcODlNeAcziCPkqo1bjZcSX3ZVLTF988oc+D/7DjSXf04f1aiWwzycFIgCMDnHmfT2Wz70b7g8ilhmmecvFH5x7e2KdKaDBnw7zknEGrALo3+3ictJ82z5AZCUEEUP9dEhra9yxaFDH0R1pOskVvKz343ikiYXZt6d9MQ5KWXqTSr2uIPrL5TQsR6wxN9EuPKptA+o/vyFYPhdFTZC8nnuepH2A+FUyic/os4On3vF0Bm+3OP//XTi7v4TlXln2NjSDgGBywOu/QL3nO2Mi30ksPZSiO3H2QAPF92pGgWKanjHYwkkEBFV8cYP9eSHhZSRcNBD2g==" />
+        </div>--%>
+
+        <script type="text/javascript">
+            //<![CDATA[
+            var theForm = document.forms['aspnetForm'];
+            if (!theForm) {
+                theForm = document.aspnetForm;
+            }
+            function __doPostBack(eventTarget, eventArgument) {
+                if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+                    theForm.__EVENTTARGET.value = eventTarget;
+                    theForm.__EVENTARGUMENT.value = eventArgument;
+                    theForm.submit();
+                }
+            }
+//]]>
+        </script>
+
+
+        <script src="/CDSCO-App/WebResource.axd?d=_EH0DHUk3Ba9wR9RFsr3YMr1OXGSUu__moML6P_vMHmFv6OP3teYUWKuFPwZ-ft-Bgl2t0QAI2cBHI_00&amp;t=637219497011884670" type="text/javascript"></script>
+        <script src="/CDSCO-App/ScriptResource.axd?d=r2HFOjstVhMlPcFcAWsSO29VanpFPPfOQhqsnInMk6T0hD91I1GjNDRVzKXj1W1ejDXhE4rmKQdCUtbw5I4TW_LrWFKHfSSHcrqoPn7qTDJkFYZT4rUwLeQKiUN3Wyy1QdPj6jgJTm40_ZA10&amp;t=ffffffffcd955fc1" type="text/javascript"></script>
+        <script src="/CDSCO-App/ScriptResource.axd?d=3jRrqZNS03AJOv1VL_NFmfVFEuCYha84Nh5ibeVDZYEWBIaxbbSqu3Osl3D1F5VKaOMHognCxX8VLEI92iXgm3H6P_R9l2Qf6OljkEdt52dr_tbA8Tnlbu8IPy7jeweXl_MU8Tqb2H4SroPsVMWejVrm4X0pQ6Tb9tXwyQ2&amp;t=ffffffffcd368728" type="text/javascript"></script>
+        <script type="text/javascript">
+            //<![CDATA[
+            if (typeof (Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+        </script>
+
+        <script src="/CDSCO-App/ScriptResource.axd?d=kS0pYIf5ISHy7jMFJQ4rtlfG658koNxI-fvuoNMQTJS-L3pIDkWLm8kdH-IwrMaNVur4M5DCCbUriF5R6qqd2plBz7NwsdWDXQz7o7F-_ZtrvluuURa9c9zKVhgTWlc5xwqbUV7bXg4wsH-97Kx93fbsmBUNJY771IIqjEAgPWfEL0OC0&amp;t=ffffffffcd368728" type="text/javascript"></script>
+        <script type="text/javascript">
+            //<![CDATA[
+            function WebForm_OnSubmit() {
+                if (typeof (ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+                return true;
+            }
+//]]>
+        </script>
+
+        <div>
+
+            <input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D356E579" />
+            <input type="hidden" name="__SCROLLPOSITIONX" id="__SCROLLPOSITIONX" value="0" />
+            <input type="hidden" name="__SCROLLPOSITIONY" id="__SCROLLPOSITIONY" value="0" />
+            <input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+        </div>
+
+
+            <!-- ======= Top Bar ======= -->
+            <div id="topbar" class="d-none d-lg-flex align-items-center fixed-top">
+                <div class="container d-flex">
+                    <div class="contact-info mr-auto" style="color: white; font-size: 12px; padding-top: 1px;">
+                        <b>Central Drugs Standard Control Organization</b>, Govt of India
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="twitter"><i class="icofont-twitter"></i></a>
+                        <a href="#" class="facebook"><i class="icofont-facebook"></i></a>
+                        <a href="#" class="instagram"><i class="icofont-instagram"></i></a>
+                        <a href="#" class="skype"><i class="icofont-skype"></i></a>
+                        <a href="#" class="linkedin"><i class="icofont-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+
+        <!-- ======= Header ======= -->
+        <!-- ======= Header ======= -->
+        <header id="header" class="fixed-top">
+            <div class="container d-flex align-items-center">
+
+                <h1 class="logo mr-auto">
+
+                    <a href="home.aspx">
+                        <img src="assets/img/logo.png" style="max-height: 64px!important; float: left;">
+
+                        <div style="font-size: 19px; width: 541px; padding-top: 13px; padding-left: 75px;" class="logtxt">
+                            <div style="color: #9a221a;">Central Drugs Standard Control Organization</div>
+                            <div style="float: right; font-size: 13px; font-weight: normal; padding-right: 5px; padding-top: 5px;">Directorate General of Health Services</div>
+                            <div style="float: right; font-size: 13px; font-weight: normal; padding-right: 5px; padding-top: 5px;">Ministry of Health & Family Welfare</div>
+                            <div style="clear: both;"></div>
+                            <div style="float: right; font-size: 13px; font-weight: normal; padding-right: 5px; padding-top: 5px;">Govt of India</div>
+                        </div>
+                    </a>
+
+                </h1>
+
+                <!-- Uncomment below if you prefer to use an image logo -->
+                <!-- <a href="index.html" class="logo mr-auto"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+                <nav class="nav-menu d-none d-lg-block">
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li class="active"><a href="#about">About</a></li>
+
+
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#login">Login</a></li>
+
+                    </ul>
+                </nav>
+                <!-- .nav-menu -->
+
+
+
+
+                <a href="home.aspx" class="appointment-btn scrollto" style="text-align: center; font-size: 16px; color:white;"><b>CDSCO</b><span> Import
+                <br>
+                    Clearance System</span><span style="font-size: 14px;"> v1.0  </span></a>
+
+            </div>
+        </header>
+        <!-- End Header -->
+        <!-- End Header -->
+
+        <!-- ======= Hero Section ======= -->
+        <section id="hero">
+            <!--Carousel Wrapper-->
+            <div id="carousel-thumb" class="carousel carousel-thumbnails slide" data-ride="carousel" data-interval="9000">
+                <!--Slides-->
+                <div class="carousel-inner" role="listbox">
+
+                    <div class="carousel-item active carousel-banner">
+                        <img class="d-block w-100 carousel-img-fit" src="https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Image_folder/slider/Minister2019-copy.jpg" alt="First slide">
+                    </div>
+                    <div class="carousel-item carousel-banner">
+                        <img class="d-block w-100 carousel-img-fit" src="assets/img/vgsomani.jpg" alt="First slide">
+                    </div>
+                    <div class="carousel-item carousel-banner">
+                        <img class="d-block w-100 carousel-img-fit" src="https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Image_folder/slider/BABE.png" alt="Second slide">
+                    </div>
+                    <div class="carousel-item carousel-banner">
+                        <img class="d-block w-100 carousel-img-fit" src="https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Image_folder/slider/clinical_trial_new.png" alt="Third slide">
+                    </div>
+
+                    <div class="carousel-item carousel-banner">
+                        <img class="d-block w-100 carousel-img-fit" src="https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Image_folder/slider/banner2_new.png" alt="Third slide">
+                    </div>
+
+                    <div class="carousel-item carousel-banner">
+                        <img class="d-block w-100 carousel-img-fit" src="https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Image_folder/slider/banner3_new.png" alt="Third slide">
+                    </div>
+                </div>
+                <!--/.Slides-->
+                <!--Controls-->
+                <a class="carousel-control-prev" href="#carousel-thumb" role="button" data-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="carousel-control-next" href="#carousel-thumb" role="button" data-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                </a>
+                <!--/.Controls-->
+                <ol class="carousel-indicators carousel-swap-adjuster carousel-banner-indicator" style="display: none;">
+                    <li data-target="#carousel-thumb" data-slide-to="0" class="active tile_3">
+                        <div>
+                            <img class="d-block w-100 " src="https://mdbootstrap.com/img/Photos/Others/Carousel-thumbs/img%20(88).jpg" class="img-fluid">
+                            <p>text example</p>
+                        </div>
+                    </li>
+                    <li data-target="#carousel-thumb" data-slide-to="1" class="tile_2">
+                        <img class="d-block w-100" src="https://mdbootstrap.com/img/Photos/Others/Carousel-thumbs/img%20(121).jpg" class="img-fluid"></li>
+                    <li data-target="#carousel-thumb" data-slide-to="2" class="tile_1">
+                        <img class="d-block w-100" src="https://mdbootstrap.com/img/Photos/Others/Carousel-thumbs/img%20(31).jpg" class="img-fluid"></li>
+                </ol>
+            </div>
+            <!--/.Carousel Wrapper-->
+
+        </section>
+        <!-- End Hero -->
+
+        <main id="main">
+
+            <!-- ======= Why Us Section ======= -->
+            <section id="why-us" class="why-us">
+                <div class="container">
+
+                    <div class="row">
+                        <div class="col-lg-4 d-flex align-items-stretch">
+                            <div class="content">
+                                <h3>Objectives of CDSCO Import Clearance System</h3>
+                                <p>
+                                    1) To put in place a system for online issuance of NOC for
+                <ul style="text-align: left;">
+                    <li>Import of Drugs.</li>
+                    <%--  <li>Import/re-import of pets (Cats &amp; Dogs only) under baggage rule or License</li>--%>
+                </ul>
+                                </p>
+                                <div class="text-center">
+                                    <%-- <a href="About.aspx" class="more-btn">Learn More <i class="bx bx-chevron-right"></i></a>--%>
+                                    <button type="button" class="more-btn" data-toggle="modal" data-target="#exampleModal" data-whatever="@mdo" style="border: 1px white solid">Learn More<i class="bx bx-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 d-flex align-items-stretch">
+                            <div class="icon-boxes d-flex flex-column justify-content-center">
+                                <div class="row">
+                                    <div class="col-xl-4 d-flex align-items-stretch">
+                                        <div class="icon-box mt-4 mt-xl-0">
+                                            <i class="bx bx-receipt"></i>
+                                            <h4>Register</h4>
+                                            <p>Importers  may fill the Registration Form for one time registration with CDSCO.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-4 d-flex align-items-stretch">
+                                        <div class="icon-box mt-4 mt-xl-0">
+                                            <i class="bx bx-cube-alt"></i>
+                                            <h4>Apply Online</h4>
+                                            <p>Apply for Import of Drugs, Cosmetics and Medical Devices.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-4 d-flex align-items-stretch">
+                                        <div class="icon-box mt-4 mt-xl-0">
+                                            <i class="bx bx-images"></i>
+                                            <h4>Track Status</h4>
+                                            <p>Importers  can view online the processing status of submitted applications.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End .content-->
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <!-- End Why Us Section -->
+            <!--Popup Learn More Start -->
+            <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel">
+                <div class="modal-dialog" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Objectives of CDSCO Import Clearance System</h3>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close" title="Close"><span aria-hidden="true">&times;</span></button>
+
+                        </div>
+                        <div class="modal-body">
+                            <div class="form-group">
+                                <fieldset runat="server" id="Fieldset1" style="padding-top: 2px; padding-bottom: 2px; padding-left: 2px; padding-right: 2px;">
+
+                                    <p>
+                                        1. To put in place a system for online issuance of NOC for
+                        <ul>
+                            <li style="text-align: left;">Import of Drugs. </li>
+                            <li style="text-align: left;">Import of Cosmetics.</li>
+                            <li style="text-align: left;">Import of Medical Devices.</li>
+                        </ul>
+                                    </p>
+                                    <p>2. To ease the Importers sign up & online application filing for their consignments.</p>
+                                    <p>3. To lessen the dwell time of CDSCO Port officers for performing scrutinization of the applications, inspection of the consignments and issuance of online NOC's.</p>
+                                    <p>4. To fully integrate CDSCO Import Clearance System with Customs SWIFT platform.</p>
+                                    <%-- <p>To act as Defence force against ingress of exotic disease of Veterinary importance by implementing the policies pertaining to import regulation, restriction, prohibition of the livestock and livestock Products, Biological and Micro- Organisms.</p>
+                    <p>To provide an internationally accepted Export Official certification as per OIE guidelines under Chapter 5.1 and 5.2 and importing country requirement.</p>
+                    <p>To inspect and register the plants/mills exporting the animal by-products.</p>--%>
+                                </fieldset>
+                            </div>
+                        </div>
+                        <%--<div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+      </div>--%>
+                    </div>
+                </div>
+            </div>
+
+            <!-- End Here -->
+
+
+            <!-- ======= About Section ======= -->
+            <section id="about" class="about">
+                <div class="container-fluid">
+
+                    <div class="row">
+                        <div class="col-xl-5 col-lg-6 video-box d-flex justify-content-center align-items-stretch">
+                            <a href="https://www.youtube.com/watch?v=jDDaplaOz7Q" class="venobox play-btn mb-4" data-vbtype="video" data-autoplay="true"></a>
+                        </div>
+
+                        <div class="col-xl-7 col-lg-6 icon-boxes d-flex flex-column align-items-stretch justify-content-center py-5 px-lg-5" style="padding-top: 0px!important; text-align: justify;">
+                            <h3>FEATURES OF CDSCO IMPORT CLEARANCE SYSTEM</h3>
+                            <%--<h3>ANIMAL QUARANTINE AND CERTIFICATION SERVICES (CDSCO)</h3>--%>
+
+                            <p>
+                                <ul>
+                                    <li style="text-align: left;">Online Registration of importers. </li>
+                                    <br />
+                                    <li style="text-align: left;">Online application filing by importers for import clearance. </li>
+                                    <br />
+                                    <li style="text-align: left;">Online status tracking of import clearance by the importers.</li>
+                                    <br />
+                                    <li style="text-align: left;">Online processing of import clearance applications by CDSCO officials by issuing any of - NOC, NSQ, Withhold, Reject or Out of Scope.</li>
+                                    <br />
+                                    <li style="text-align: left;">Dashboard for Assistant Drugs Controller & Drug Inspector for ease in finding out the received & processed applications of Provisional/Final NOC.</li>
+                                    <br />
+                                    <li style="text-align: left;">Alert mechanism to importers through SMS/emails.</li>
+                                    <br />
+                                    <li style="text-align: left;">MIS reports for Supervisors, Head Office to view pending/processed applications.</li>
+                                    <br />
+                                    <li style="text-align: left;">Dashboard for Importers to view the status of applications and its history.</li>
+                                </ul>
+                            </p>
+                            <%--<p>The purpose and scope of setting up of QUARANTINE Stations is to prevent the ingress of dangerous exotic diseases into the country through imported livestock and livestock products. The increased and faster international trade and travel exposed every country to the danger of infiltration of known and unknown transmissible diseases which have the potential of very serious and rapid spread, adverse socio-economic and human/animal health consequences. The Quarantine Services are necessary to keep the country free from many exotic diseases and CDSCO plays an important part to maintain the country disease freedom.</p>
+			
+			<p>There are many infectious diseases of livestock which are prevalent in other countries but luckily not present in India. It is therefore necessary that such exotic diseases do not gain entry into our country through movement of livestock and livestock product from across the borders. The entire procedure of keeping a watch on livestock disease is the responsibility of the Office of International Epizooties (O.I.E.) through its International Zoo Sanitary Code. For this purpose this organization has classified the prevalent disease into three broad spectra according to the severity and ease of transmission. These broad spectrum diseases are classified as List A, List B and List C diseases. Zoonosis is also the important component of CDSCO wherein the human health is ensured by strict implementation of CDSCO regulations.</p>
+			
+			<p> Keeping this in view, Government of India initiated a central sector scheme namely “Animal Quarantine & Certification Services” (CDSCO) during the Fourth Five Year Plan (1969-70) under which four Animal Quarantine stations were set up at Delhi, Chennai, Kolkata & Mumbai and now also in Hyderabad and Bangalore.</p>--%>
+
+                            <!-- <p>The speedy travel by air has reduced the travel time which used to be an effective barrier when the transport was done by sea. Even sea travel has become quicker now-a-days and so gone all the days when the travel used to be for many days which generally exceeded the incubation period of many acute diseases thus exposing the presence of an infection in the livestock during such travel. Hence, an efficient Animal Quarantine Organization is necessary for conducting checks at the International Airports/Seaports and land routes. Because livestock may covertly carry pathogens without showing overt signs of clinical disease, they must be held in quarantine for observation and testing to establish their pathogen free status before release. Similarly, livestock products are also need to be checked technically before entering into the country. Moreover, in present circumstances CDSCO can play major role in preventing illegal trade by using transplant and surgical procedures in animals. Bio terrorism is an area where CDSCO can be of great help and support for other security agencies.</p>
+
+      -->
+
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <!-- End About Section -->
+
+            <!-- ======= Counts Section ======= -->
+            <section id="counts" class="counts">
+                <div class="container">
+
+                    <div class="row">
+
+                    <div class="col-lg-3 col-md-6" runat="server" visible="false" >
+            <div class="count-box">
+              <i class="icofont-doctor-alt"></i>
+              <span data-toggle="counter-up">
+                  <label runat="server" id="lblExport"></label>
+              </span>
+              <p>CHA</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mt-5 mt-md-0">
+            <div class="count-box">
+               <i class="icofont-doctor-alt"></i>
+              <span data-toggle="counter-up">
+                  <label runat="server" id="lblImport"></label>
+              </span>
+              <p>Importer</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mt-5 mt-lg-0">
+            <div class="count-box">
+              <i class="icofont-world"></i>
+              <span data-toggle="counter-up">
+                <label runat="server" id="lblOther"></label>
+              </span>
+              <p>Port</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mt-5 mt-lg-0">
+            <div class="count-box">
+              <i class="icofont-certificate-alt-1"></i>
+              <span data-toggle="counter-up">
+                  <label runat="server" id="lblCertification"></label>
+              </span>
+              <p>NOC</p>
+            </div>
+          </div>
+                    </div>
+                </div>
+            </section>
+            <!-- End Counts Section -->
+
+            <!-- ======= Services Section ======= -->
+           <section id="services" class="services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Services</h2>          
+        </div>
+        <div class="row">
+		<div class="col-md-4 ">
+			<div class="box">							
+				<div class="box-icon">
+					<div class="image"><i class="fa fa-commenting-o"></i></div>
+					<div class="info">
+						<h3 class="title">Public Grievance</h3>
+						<p>
+						<ul style="text-align:left;" class="newul">
+                                <li> <a href="https://www.aqcsindia.in/grievances.html" target="_blank" style="color: #337ab7; font-size: 16px;">Grievances</a>
+                                </li>
+                        </ul>
+						</p>
+						<div class="more"><a href="#" title="Title Link">	Read More <i class="fa fa-angle-double-right"></i></a>
+						</div>
+					</div>
+				</div>
+				<div class="space"></div>
+			</div> 
+		</div>		
+			<div class="col-md-4 d-flex align-items-stretch">
+			<div class="box" style="width: 100%;">							
+				<div class="box-icon">
+					<div class="image"><i class="fa fa-download"></i></div>
+					<div class="info">
+						<h3 class="title">Import Alert</h3>
+						<p>
+							<ul style="text-align:left;" class="newul">
+                                <li><a href="http://CDSCO.gov.in/Content/Advisories.aspx" target="_blank" style="color: #337ab7; font-size: 16px;">Advisories & Circulars </a>
+                                </li>
+                                <li><a href="http://CDSCO.gov.in/Content/Convicts.aspx" target="_blank" style="color: #337ab7; font-size: 16px;">Convicts</a>
+                                </li>                              
+                            </ul>
+						</p>
+						<div class="more">
+							<a href="#" title="Title Link">
+								Read More <i class="fa fa-angle-double-right"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+				<div class="space"></div>
+			</div> 
+		</div>
+		
+		<div class="col-md-4 d-flex align-items-stretch">
+			<div class="box">							
+				<div class="box-icon">
+					<div class="image"><i class="fa fa-download"></i></div>
+					<div class="info">
+						<h3 class="title">Importer Updates</h3>
+						<p>
+						<ul style="text-align:left;" class="newul">
+                                <li><a href="http://23.99.133.89/aqcs-web/Home.aspx#" target="_blank" style="color: #337ab7; font-size: 16px;">Download User Manual for Importer for Registration.</a> </li>
+                                <li><a href="http://23.99.133.89/aqcs-web/Home.aspx#" target="_blank" style="color: #337ab7; font-size: 16px;">Download User Manual for Importer for Filing Application Forms.</a></li>
+                                <li><a href="http://23.99.133.89/aqcs-web/Home.aspx#" target="_blank" style="color: #337ab7; font-size: 16px;">Download User Manual for Document Briefcase.</a></li>
+                        </ul>
+						</p>
+						<div class="more">
+							<a href="#" title="Title Link">
+								Read More <i class="fa fa-angle-double-right"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+				<div class="space"></div>
+			</div> 
+		</div>
+
+        </div>
+
+      </div>
+    </section>
+            <!-- End Services Section -->
+
+            <!-- ======= Appointment Section ======= -->
+            <section id="login" class="appointment section-bg">
+                <div class="container">
+
+                    <div class="section-title">
+                        <h2>Login Info</h2>
+
+                    </div>
+                    <!-- Content Place Holder -->
+
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+
+
+
+                </div>
+            </section>
+            <!-- End Appointment Section -->
+
+            <!-- ======= Departments Section ======= -->
+
+            <!-- ======= Doctors Section ======= -->
+
+            <!-- ======= Frequently Asked Questions Section ======= -->
+            <section id="faq" class="faq section-bg">
+                <div class="container">
+
+                    <div class="section-title">
+                        <h2>Frequently Asked Questions</h2>
+
+                    </div>
+
+                    <div class="faq-list">
+                        <ul>
+                            <li data-aos="fade-up">
+                                <i class="bx bx-help-circle icon-help"></i><a data-toggle="collapse" class="collapse" href="#faq-list-1">How to Sign up as Importer in the online Import Clearance System?<i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+                                <div id="faq-list-1" class="collapse show" data-parent=".faq-list">
+                                    <p>
+                                        In order to create login credentials in the online Import Clearance System visit our site http://xxxxx.xxxx.xxx.xx and click on  Sign-Up (Importer) Option
+                  Declare all mandatory details such as name, organisation details, address details and click on Submit to create the login credentials.
+                 In case of Importer, the login credentials will be created as soon as the registration application is submitted.
+                                    </p>
+                                </div>
+                            </li>
+
+                            <li data-aos="fade-up" data-aos-delay="100">
+                                <i class="bx bx-help-circle icon-help"></i><a data-toggle="collapse" href="#faq-list-2" class="collapsed">What is the Procedure for applying for Import applications?<i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+                                <div id="faq-list-2" class="collapse" data-parent=".faq-list">
+                                    <p>
+                                        Login with your login credential. Select the appropriate application form and fill in all the details. 
+                  Upload the relevant Supporting Documents and then submit the application.
+                                    </p>
+                                </div>
+                            </li>
+
+                            <li data-aos="fade-up" data-aos-delay="200">
+                                <i class="bx bx-help-circle icon-help"></i><a data-toggle="collapse" href="#faq-list-3" class="collapsed">How to Upload Documents?<i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+                                <div id="faq-list-3" class="collapse" data-parent=".faq-list">
+                                    <p>
+                                        The physical documents are to be scanned and separate pdf generated for each document type for uploading with application form.
+                                    </p>
+                                </div>
+                            </li>
+
+                            <li data-aos="fade-up" data-aos-delay="300">
+                                <i class="bx bx-help-circle icon-help"></i><a data-toggle="collapse" href="#faq-list-4" class="collapsed">What is the fees?<i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+                                <div id="faq-list-4" class="collapse" data-parent=".faq-list">
+                                    <p>
+                                        There is no application fees in import clearance system. However the laboratories may charge their own fees for testing purpose.
+                                    </p>
+                                </div>
+                            </li>
+
+                            <li data-aos="fade-up" data-aos-delay="400">
+                                <i class="bx bx-help-circle icon-help"></i><a data-toggle="collapse" href="#faq-list-5" class="collapsed">How to retrieve login credentials?<i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+                                <div id="faq-list-5" class="collapse" data-parent=".faq-list">
+                                    <p>
+                                        The login Credentials can be retrieved from the Import Clearance System by clicking the forgot password lin provided.
+                                    </p>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </div>
+            </section>
+            <!-- End Frequently Asked Questions Section -->
+
+            <!-- ======= Testimonials Section ======= -->
+
+            <!-- ======= Gallery Section ======= -->
+
+            <!-- ======= Contact Section ======= -->
+            <section id="contact" class="contact">
+                <div class="container">
+
+                    <div class="section-title">
+                        <h2>Get in Touch</h2>
+
+                    </div>
+                </div>
+
+                <div>
+                   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d112061.05493411835!2d77.1035601625!3d28.63252030000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd29e419852f%3A0x6112534dc8028953!2sThe%20Central%20Drugs%20Standard%20Control%20Organisation!5e0!3m2!1sen!2sin!4v1660728292051!5m2!1sen!2sin" style="border:0;width:100%;height: 350px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+		
+                </div>
+
+                <div class="container">
+                    <div class="row mt-5">
+
+                        <div class="col-lg-4">
+                            <div class="info">
+                                <div class="address">
+                                    <i class="icofont-google-map"></i>
+                                    <h4>Location:</h4>
+                                    <p>
+                                        Old Delhi Gurgaon Road, Kapashera
+                                    </p>
+                                </div>
+
+                                <div class="email">
+                                    <i class="icofont-envelope"></i>
+                                    <h4>Email:</h4>
+                                    <p>info[at]CDSCO[dot]com </p>
+                                </div>
+
+                                <div class="phone">
+                                    <i class="icofont-phone"></i>
+                                    <h4>Call:</h4>
+                                    <p>011 - 25063272</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-lg-8 mt-5 mt-lg-0">
+
+                            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+                                <div class="form-row">
+                                    <div class="col-md-6 form-group">
+                                        <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 chars" />
+                                        <div class="validate"></div>
+                                    </div>
+                                    <div class="col-md-6 form-group">
+                                        <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email" />
+                                        <div class="validate"></div>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" data-rule="minlen:4" data-msg="Please enter at least 8 chars of subject" />
+                                    <div class="validate"></div>
+                                </div>
+                                <div class="form-group">
+                                    <textarea class="form-control" name="message" rows="5" data-rule="required" data-msg="Please write something for us" placeholder="Message"></textarea>
+                                    <div class="validate"></div>
+                                </div>
+                                <div class="form-group">
+                                    <tr>
+                                        <td align="left" style="border-style: none solid solid solid; border-width: 1px; border-color: #C0C0C0; font-weight: bold; text-align: left; padding-left: 5px;">Please enter the character visible
+                                        <br />
+                                            in the box below&nbsp;<font size="1" color="red">*</font>
+                                        </td>
+                                        <td align="left" style="text-align: left; border-style: none solid solid none; border-width: 1px; border-color: #C0C0C0; padding-left: 5px">
+                                            <asp:TextBox ID="txt_Captcha" CssClass="textEntry1" autocomplete="off" ValidationGroup="GP1" runat="server"
+                                                ToolTip="Please enter here the numbers visible in the image below"></asp:TextBox>
+                                            <asp:RequiredFieldValidator ID="RFV_Captcha" runat="server" ControlToValidate="txt_Captcha"
+                                                ErrorMessage="Please Enter the charcters visible in the box below" Display="Dynamic"
+                                                ValidationGroup="GP1" CssClass="Error"></asp:RequiredFieldValidator>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td align="center" style="font-weight: bold; text-align: left; border-style: none solid solid solid; border-width: 1px; border-color: #C0C0C0; padding-left: 5px">&nbsp;
+                                        </td>
+                                        <td align="center" style="text-align: left; border-style: none solid solid none; border-width: 1px; border-color: #C0C0C0; padding-left: 5px">
+                                            <img id="chapthca" runat="server" alt="Captcha" src="~/JpegImage.aspx" />
+                                        </td>
+                                    </tr>
+                                </div>
+                                <div class="mb-3" runat="server" visible="false">
+                                    <div class="loading">Loading</div>
+                                    <div class="error-message"></div>
+                                    <div class="sent-message">Your message has been sent. Thank you!</div>
+                                </div>
+                                <div class="text-center">
+                                    <asp:Button runat="server" Text="Send Message" ID="btnSubmit" OnClick="btnSubmit_Click"></asp:Button>
+                                    <div align="center" style="width: 100%;">
+                                        <div align="center" runat="server" id="ER_DIV" visible="false" style="border: 1px solid #FF3399; background-color: #FFCCFF; width: 95%; height: 20px; font-family: Tahoma; font-size: smaller; font-weight: bold; color: #CC0066;">
+                                            <asp:Label runat="server" ID="lbl_Error" Font-Names="tahoma" Font-Bold="True" Font-Size="9pt"></asp:Label>
+                                        </div>
+                                        <div align="center" runat="server" id="Success_Div" visible="false" style="width: 95%; height: 20px; font-family: Tahoma; font-size: smaller; font-weight: bold; color: gray">
+                                            <asp:Label runat="server" ID="lbl_Success" Font-Names="tahoma" Font-Bold="True" Font-Size="9pt"></asp:Label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+            <!-- End Contact Section -->
+
+        </main>
+        <!-- End #main -->
+
+        <!-- ======= Footer ======= -->
+        <!-- ======= Footer ======= -->
+        <footer id="footer">
+
+            <div class="container d-md-flex" style="padding: 8px;">
+
+                <div class="mr-md-auto text-center text-md-left">
+                    <div class="copyright" style="font-weight: bold; font-size: 12px; padding-top: 5px;">
+                        &copy; 2022. All Rights Reserved. Designed by Logicsoft
+                    </div>
+                    <div class="credits">
+                    </div>
+                </div>
+                <div class="social-links text-center text-md-right pt-3 pt-md-0">
+                    <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+                    <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+                    <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
+                    <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
+                    <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+
+        <div id="preloader">
+            <!-- <img src="assets/img/logo.png" style="max-height: 64px!important;float: left;"> -->
+        </div>
+        <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
+        <script src="assets/vendor/jquery/jquery.min.js"></script>
+        <!-- 
+This is a variation on a basic bootstrap carousel example, which I forked this from.
+The key differences present here are:
+1. When moving to a mobile view, the images *should* compress and hidden overflow their content area while
+staying centered.
+2. Text is manuvered to be over the images, so that you could present a title or product information, whatever
+your use case may be, over the image.
+
+It's not much, but it took more finagling than you might think. These changes are tested only
+on my own usecase, so YMMV.
+-->
+        <div>
+
+            <!-- Vendor JS Files -->
+          <%--  <script src="CSS/HomeCSS/js/jquery-3.6.0.min.js"></script>--%>
+            <!-- New Code -->
+            <script>
+                $(document).ready(function () {
+                    $(this).scrollTop(0);
+                });
+            </script>
+            
+
+            <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+            <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+            <script src="assets/vendor/php-email-form/validate.js"></script>
+            <script src="assets/vendor/venobox/venobox.min.js"></script>
+            <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
+            <script src="assets/vendor/counterup/counterup.min.js"></script>
+            <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+            <script src="assets/vendor/bootstrap-datepicker/js/bootstrap-datepicker.min.js"></script>
+
+            <!-- Template Main JS File -->
+
+            <script src="assets/js/main.js"></script>
+
+            <script type="text/javascript">
+
+                jQuery(document).ready(function ($) {
+
+                    var options = {
+                        $FillMode: 2,                                       //[Optional] The way to fill image in slide, 0 stretch, 1 contain (keep aspect ratio and put all inside slide), 2 cover (keep aspect ratio and cover whole slide), 4 actual size, 5 contain for large image, actual size for small image, default value is 0
+                        $AutoPlay: 1,                                       //[Optional] Auto play or not, to enable slideshow, this option must be set to greater than 0. Default value is 0. 0: no auto play, 1: continuously, 2: stop at last slide, 4: stop on click, 8: stop on user navigation (by arrow/bullet/thumbnail/drag/arrow key navigation)
+                        $Idle: 4000,                                        //[Optional] Interval (in milliseconds) to go for next slide since the previous stopped if the slider is auto playing, default value is 3000
+                        $PauseOnHover: 1,                                   //[Optional] Whether to pause when mouse over if a slider is auto playing, 0 no pause, 1 pause for desktop, 2 pause for touch device, 3 pause for desktop and touch device, 4 freeze for desktop, 8 freeze for touch device, 12 freeze for desktop and touch device, default value is 1
+
+                        $ArrowKeyNavigation: 1,   			                //[Optional] Steps to go for each navigation request by pressing arrow key, default value is 1.
+                        $SlideEasing: $Jease$.$OutQuint,                    //[Optional] Specifies easing for right to left animation, default value is $Jease$.$OutQuad
+                        $SlideDuration: 800,                                //[Optional] Specifies default duration (swipe) for slide in milliseconds, default value is 500
+                        $MinDragOffsetToSlide: 20,                          //[Optional] Minimum drag offset to trigger slide, default value is 20
+                        //$SlideWidth: 600,                                 //[Optional] Width of every slide in pixels, default value is width of 'slides' container
+                        //$SlideHeight: 300,                                //[Optional] Height of every slide in pixels, default value is height of 'slides' container
+                        $SlideSpacing: 0, 					                //[Optional] Space between each slide in pixels, default value is 0
+                        $UISearchMode: 1,                                   //[Optional] The way (0 parellel, 1 recursive, default value is 1) to search UI components (slides container, loading screen, navigator container, arrow navigator container, thumbnail navigator container etc).
+                        $PlayOrientation: 1,                                //[Optional] Orientation to play slide (for auto play, navigation), 1 horizental, 2 vertical, 5 horizental reverse, 6 vertical reverse, default value is 1
+                        $DragOrientation: 1,                                //[Optional] Orientation to drag slide, 0 no drag, 1 horizental, 2 vertical, 3 either, default value is 1 (Note that the $DragOrientation should be the same as $PlayOrientation when $Cols is greater than 1, or parking position is not 0)
+
+                        $BulletNavigatorOptions: {                          //[Optional] Options to specify and enable navigator or not
+                            $Class: $JssorBulletNavigator$,                 //[Required] Class to create navigator instance
+                            $ChanceToShow: 2,                               //[Required] 0 Never, 1 Mouse Over, 2 Always
+                            $SpacingX: 8,                                   //[Optional] Horizontal space between each item in pixel, default value is 0
+                            $Orientation: 1                                //[Optional] The orientation of the navigator, 1 horizontal, 2 vertical, default value is 1
+                        },
+
+                        $ArrowNavigatorOptions: {                           //[Optional] Options to specify and enable arrow navigator or not
+                            $Class: $JssorArrowNavigator$,                  //[Requried] Class to create arrow navigator instance
+                            $ChanceToShow: 2                                 //[Optional] Steps to go for each navigation request, default value is 1
+                        }
+                    };
+
+                    var jssor_slider1 = new $JssorSlider$("slider1_container", options);
+
+                    //responsive code begin
+                    //you can remove responsive code if you don't want the slider scales while window resizing
+                    function ScaleSlider() {
+                        var bodyWidth = document.body.clientWidth;
+                        if (bodyWidth)
+                            jssor_slider1.$ScaleWidth(Math.min(bodyWidth, 1920));
+                        else
+                            window.setTimeout(ScaleSlider, 30);
+                    }
+                    ScaleSlider();
+
+                    $(window).bind("load", ScaleSlider);
+                    $(window).bind("resize", ScaleSlider);
+                    $(window).bind("orientationchange", ScaleSlider);
+                    //responsive code end
+                });
+
+
+                //<![CDATA[
+                var Page_Validators = new Array(document.getElementById("ctl00_MainContent_UserNameRequired"), document.getElementById("ctl00_MainContent_PasswordRequired"), document.getElementById("ctl00_RFV_Captcha"));
+//]]>
+            </script>
+
+            <script type="text/javascript">
+                //<![CDATA[
+                var ctl00_MainContent_UserNameRequired = document.all ? document.all["ctl00_MainContent_UserNameRequired"] : document.getElementById("ctl00_MainContent_UserNameRequired");
+                ctl00_MainContent_UserNameRequired.controltovalidate = "ctl00_MainContent_txtUserid";
+                ctl00_MainContent_UserNameRequired.errormessage = "User Name is required.";
+                ctl00_MainContent_UserNameRequired.display = "Dynamic";
+                ctl00_MainContent_UserNameRequired.validationGroup = "LoginUserValidationGroup";
+                ctl00_MainContent_UserNameRequired.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+                ctl00_MainContent_UserNameRequired.initialvalue = "";
+                var ctl00_MainContent_PasswordRequired = document.all ? document.all["ctl00_MainContent_PasswordRequired"] : document.getElementById("ctl00_MainContent_PasswordRequired");
+                ctl00_MainContent_PasswordRequired.controltovalidate = "ctl00_MainContent_txtpwd";
+                ctl00_MainContent_PasswordRequired.errormessage = "Password is required.";
+                ctl00_MainContent_PasswordRequired.display = "Dynamic";
+                ctl00_MainContent_PasswordRequired.validationGroup = "LoginUserValidationGroup";
+                ctl00_MainContent_PasswordRequired.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+                ctl00_MainContent_PasswordRequired.initialvalue = "";
+                var ctl00_RFV_Captcha = document.all ? document.all["ctl00_RFV_Captcha"] : document.getElementById("ctl00_RFV_Captcha");
+                ctl00_RFV_Captcha.controltovalidate = "ctl00_txt_Captcha";
+                ctl00_RFV_Captcha.errormessage = "Please Enter the charcters visible in the box below";
+                ctl00_RFV_Captcha.display = "Dynamic";
+                ctl00_RFV_Captcha.validationGroup = "GP1";
+                ctl00_RFV_Captcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+                ctl00_RFV_Captcha.initialvalue = "";
+//]]>
+            </script>
+
+
+            <script type="text/javascript">
+                //<![CDATA[
+
+                var Page_ValidationActive = false;
+                if (typeof (ValidatorOnLoad) == "function") {
+                    ValidatorOnLoad();
+                }
+
+                function ValidatorOnSubmit() {
+                    if (Page_ValidationActive) {
+                        return ValidatorCommonOnSubmit();
+                    }
+                    else {
+                        return true;
+                    }
+                }
+                theForm.oldSubmit = theForm.submit;
+                theForm.submit = WebForm_SaveScrollPositionSubmit;
+
+                theForm.oldOnSubmit = theForm.onsubmit;
+                theForm.onsubmit = WebForm_SaveScrollPositionOnSubmit;
+
+                document.getElementById('ctl00_MainContent_UserNameRequired').dispose = function () {
+                    Array.remove(Page_Validators, document.getElementById('ctl00_MainContent_UserNameRequired'));
+                }
+
+                document.getElementById('ctl00_MainContent_PasswordRequired').dispose = function () {
+                    Array.remove(Page_Validators, document.getElementById('ctl00_MainContent_PasswordRequired'));
+                }
+
+                document.getElementById('ctl00_RFV_Captcha').dispose = function () {
+                    Array.remove(Page_Validators, document.getElementById('ctl00_RFV_Captcha'));
+                }
+//]]>
+            </script>
+    </form>
+</body>
+
+</html>

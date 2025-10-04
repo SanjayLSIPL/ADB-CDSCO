@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="efe92610-f84e-4e0d-9cbf-fa3ff8ed35ff" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:57804/InspectionOfficer.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="InspectionOfficer.wsdl" MetadataType="Wsdl" ID="56618ff6-5792-4da3-b614-557e94635a09" SourceId="1" SourceUrl="http://localhost:57804/InspectionOfficer.svc?wsdl" />
+    <MetadataFile FileName="InspectionOfficer3.xsd" MetadataType="Schema" ID="6287b805-a161-44f7-b582-8126ba771365" SourceId="1" SourceUrl="http://localhost:57804/InspectionOfficer.svc?xsd=xsd2" />
+    <MetadataFile FileName="InspectionOfficer2.xsd" MetadataType="Schema" ID="95aaad0f-ce32-43e8-9894-2bfc5e051a64" SourceId="1" SourceUrl="http://localhost:57804/InspectionOfficer.svc?xsd=xsd1" />
+    <MetadataFile FileName="InspectionOfficer.xsd" MetadataType="Schema" ID="db3594d8-09fc-4fbc-86e8-4f3800d48b6b" SourceId="1" SourceUrl="http://localhost:57804/InspectionOfficer.svc?xsd=xsd4" />
+    <MetadataFile FileName="InspectionOfficer.disco" MetadataType="Disco" ID="e1b81e12-17e2-4353-82d6-63f2dfd2f5d5" SourceId="1" SourceUrl="http://localhost:57804/InspectionOfficer.svc?disco" />
+    <MetadataFile FileName="InspectionOfficer4.xsd" MetadataType="Schema" ID="1d64ca98-55d9-4d12-96f8-5ace96156978" SourceId="1" SourceUrl="http://localhost:57804/InspectionOfficer.svc?xsd=xsd3" />
+    <MetadataFile FileName="InspectionOfficer1.xsd" MetadataType="Schema" ID="9f2d65c7-9414-4b05-bb0e-da9a602d739c" SourceId="1" SourceUrl="http://localhost:57804/InspectionOfficer.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

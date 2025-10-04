@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="07741c8e-a93c-4059-86d7-63b1f9b5fe5d" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:57804/Laboratory.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Laboratory1.xsd" MetadataType="Schema" ID="c2cad9bd-d187-493b-bf20-f1855daec80b" SourceId="1" SourceUrl="http://localhost:57804/Laboratory.svc?xsd=xsd0" />
+    <MetadataFile FileName="Laboratory3.xsd" MetadataType="Schema" ID="d48de613-ae2b-49ef-b569-e747168ef864" SourceId="1" SourceUrl="http://localhost:57804/Laboratory.svc?xsd=xsd2" />
+    <MetadataFile FileName="Laboratory.xsd" MetadataType="Schema" ID="e2a28a16-575c-4a9e-9bba-4d4f2377a747" SourceId="1" SourceUrl="http://localhost:57804/Laboratory.svc?xsd=xsd1" />
+    <MetadataFile FileName="Laboratory2.xsd" MetadataType="Schema" ID="294aee57-c56b-4566-8568-769f444ccf29" SourceId="1" SourceUrl="http://localhost:57804/Laboratory.svc?xsd=xsd3" />
+    <MetadataFile FileName="Laboratory4.xsd" MetadataType="Schema" ID="9440d4ae-511d-4641-b9fa-53518f373e1e" SourceId="1" SourceUrl="http://localhost:57804/Laboratory.svc?xsd=xsd4" />
+    <MetadataFile FileName="Laboratory.wsdl" MetadataType="Wsdl" ID="66076c57-0eaf-4ad6-aac1-a77d4f05d3e3" SourceId="1" SourceUrl="http://localhost:57804/Laboratory.svc?wsdl" />
+    <MetadataFile FileName="Laboratory.disco" MetadataType="Disco" ID="c9e2ebfc-f9ae-46c1-bd16-727e8b366ae5" SourceId="1" SourceUrl="http://localhost:57804/Laboratory.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="c5fb3167-c4db-4ff2-9dbf-1f5844d48a6b" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:52841/AO_HomeSearch.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="AO_HomeSearch.disco" MetadataType="Disco" ID="22a93491-6fe3-49f2-8693-03c04f86929f" SourceId="1" SourceUrl="http://localhost:52841/AO_HomeSearch.svc?disco" />
+    <MetadataFile FileName="AO_HomeSearch.wsdl" MetadataType="Wsdl" ID="286e0dba-8f7c-4d17-92e8-e55a11079fbe" SourceId="1" SourceUrl="http://localhost:52841/AO_HomeSearch.svc?wsdl" />
+    <MetadataFile FileName="AO_HomeSearch.xsd" MetadataType="Schema" ID="c7d31f7a-a0b3-49fc-a3fd-b0c937d35b4b" SourceId="1" SourceUrl="http://localhost:52841/AO_HomeSearch.svc?xsd=xsd2" />
+    <MetadataFile FileName="AO_HomeSearch1.xsd" MetadataType="Schema" ID="aa561f07-039f-4de7-9e57-935a2a5fe131" SourceId="1" SourceUrl="http://localhost:52841/AO_HomeSearch.svc?xsd=xsd1" />
+    <MetadataFile FileName="AO_HomeSearch2.xsd" MetadataType="Schema" ID="f20248bb-2099-4211-b0ec-97d4bbacc73c" SourceId="1" SourceUrl="http://localhost:52841/AO_HomeSearch.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

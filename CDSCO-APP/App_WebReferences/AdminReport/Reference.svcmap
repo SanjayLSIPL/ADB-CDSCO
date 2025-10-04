@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="f473a3d6-150b-47d2-bf28-5a87739ca8fd" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:57804/AdminReport.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="AdminReport.disco" MetadataType="Disco" ID="9184f3c6-e8cb-4acf-bfbb-924ed7c51b12" SourceId="1" SourceUrl="http://localhost:57804/AdminReport.svc?disco" />
+    <MetadataFile FileName="AdminReport.wsdl" MetadataType="Wsdl" ID="6a99cb3b-8d2d-40d7-ade3-2d7d76fc22ed" SourceId="1" SourceUrl="http://localhost:57804/AdminReport.svc?wsdl" />
+    <MetadataFile FileName="AdminReport.xsd" MetadataType="Schema" ID="38be6a91-ccbc-4fcb-b0df-2dc57d897f83" SourceId="1" SourceUrl="http://localhost:57804/AdminReport.svc?xsd=xsd3" />
+    <MetadataFile FileName="AdminReport1.xsd" MetadataType="Schema" ID="3a2c3107-b490-4882-a797-7eca57e029dd" SourceId="1" SourceUrl="http://localhost:57804/AdminReport.svc?xsd=xsd2" />
+    <MetadataFile FileName="AdminReport2.xsd" MetadataType="Schema" ID="dbec9df1-106a-4518-8a35-310f730e2733" SourceId="1" SourceUrl="http://localhost:57804/AdminReport.svc?xsd=xsd1" />
+    <MetadataFile FileName="AdminReport3.xsd" MetadataType="Schema" ID="4643c966-da8a-4fc8-b871-b0a6a7146cd5" SourceId="1" SourceUrl="http://localhost:57804/AdminReport.svc?xsd=xsd0" />
+    <MetadataFile FileName="AdminReport4.xsd" MetadataType="Schema" ID="e727c80d-c9ac-4841-9347-f8e2c82d670d" SourceId="1" SourceUrl="http://localhost:57804/AdminReport.svc?xsd=xsd4" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
